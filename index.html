@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CORE_ADMIN - Painel de Automação e Sistemas Críticos">
+    <title>Presença_WEB</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="cyber-theme">
+
+    <div class="scanlines"></div>
+    <div class="noise"></div>
+    <div class="glow-bg"></div>
+
+    <header class="system-header">
+        <div class="container header-grid">
+            <div class="sys-info">
+                <span class="blink">●</span> STATUS: <span class="text-neon">ATIVO</span>
+                <span class="separator">|</span> NÓ: <span class="text-neon">BRAZIL_SO_01</span>
+            </div>
+            <div class="logo">Presença_<span class="text-neon">WEB</span></div>
+            <nav class="sys-menu">
+                <a href="#hero">INÍCIO</a>
+                <a href="#portfolio">PROJETOS</a>
+                <a href="#workflow">PROCESSO</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="container">
+            <div class="hero-frame">
+                <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                
+                <div class="hero-content">
+                    <h1 id="typewriter">Otimizando processos complexos.</h1>
+                    <p class="sub-text">Arquitetura de sistemas focada em automação industrial, segurança executiva e gestão de acessos. Soluções Fullstack de alta performance.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="label-wrapper"><span class="label">EFICIÊNCIA_SISTEMA</span><span class="percent text-neon">100%</span></div>
+                            <div class="bar"><div class="fill" style="width: 100%"></div></div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="label-wrapper"><span class="label">INTEGRIDADE_DADOS</span><span class="percent text-neon">100%</span></div>
+                            <div class="bar"><div class="fill" style="width: 99%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="container">
+            <h2 class="section-title"><span class="code-num">01_</span>PROJETOS_ATIVOS</h2>
+            <div class="project-grid">
+                <article class="p-card">
+                    <div class="p-header"></div>
+                    <h3>Hub Energia Solar</h3>
+                    <p>Desenvolvimento de uma plataforma projetada especificamente para empresas de engenharia e instalação de sistemas</p>
+                    <div class="p-footer"><span class="tag">Solar</span><span class="status-pulse blink">●</span></div>
+                </article>
+
+                <article class="p-card">
+                    <div class="p-header"></div>
+                    <h3>Segurança VIP</h3>
+                    <p>Interface de agenciamento de elite com foco em autoridade e sigilo.</p>
+                    <div class="p-footer"><span class="tag">Segurança</span><span class="status-pulse blink">●</span></div>
+                </article>
+
+                <article class="p-card">
+                    <div class="p-header"></div>
+                    <h3>Certificados SSMA</h3>
+                    <p>Gestão automatizada de normas e documentos de segurança industrial.</p>
+                    <div class="p-footer"><span class="tag">Sistemas</span><span class="status-pulse blink">●</span></div>
+                </article>
+
+                <article class="p-card">
+                    <div class="p-header"></div>
+                    <h3>Checklist Industrial</h3>
+                    <p>Validação de fluxos operacionais para logística de alta performance.</p>
+                    <div class="p-footer"><span class="tag">Logística</span><span class="status-pulse blink">●</span></div>
+                </article>
+            </div>
+        </section>
+
+        <section id="workflow" class="container">
+            <h2 class="section-title"><span class="code-num">02_</span>MÉTODO_OPERACIONAL</h2>
+            <div class="workflow-steps">
+                <div class="step">
+                    <div class="step-head"><span>01</span> ANALISAR</div>
+                    <p>Identificação de falhas e gargalos em processos analógicos.</p>
+                </div>
+                <div class="step">
+                    <div class="step-head"><span>02</span> AUTOMATIZAR</div>
+                    <p>Desenvolvimento de códigos e fluxos de dados inteligentes.</p>
+                </div>
+                <div class="step">
+                    <div class="step-head"><span>03</span> ESCALAR</div>
+                    <p>Implantação e monitoramento 24/7 para crescimento estável.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="container">
+            <div class="form-wrapper">
+                <div class="form-header-terminal">
+                    <span class="title">SOLICITAR_PROTOCOLO_DE_SERVIÇO</span>
+                    <span class="ver">VER_3.0.0</span>
+                </div>
+                <form id="dual-form" action="https://formspree.io/f/xqegozny" method="POST">
+                    <div class="input-row">
+                        <div class="field">
+                            <label>NOME_IDENTIFICAÇÃO</label>
+                            <input type="text" name="nome" id="nome" required placeholder="SEU NOME">
+                        </div>
+                        <div class="field">
+                            <label>E-MAIL_REPOSTA</label>
+                            <input type="email" name="email" id="email" required placeholder="SEU@EMAIL.COM">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label>TELEFONE_CONTATO (WHATSAPP)</label>
+                        <input type="text" name="whatsapp" id="whatsapp_input" required placeholder="(00) 00000-0000">
+                    </div>
+                    <div class="field">
+                        <label>DESCRIÇÃO_DA_DEMANDA</label>
+                        <textarea name="mensagem" id="mensagem" rows="5" required placeholder="O QUE PRECISA SER AUTOMATIZADO?"></textarea>
+                    </div>
+
+                    <button type="submit" id="btn-submit">EXECUTAR</button>
+                    <div id="form-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="system-footer">
+        <div class="container footer-grid">
+            <div class="sys-logs">
+                <p>>_ CPU: <span id="cpu-val" class="text-neon">--</span></p>
+                <p>>_ RAM: <span id="mem-val" class="text-neon">--</span></p>
+            </div>
+            <div class="legal">
+                <p>Presença_WEB // © 2026 // CONEXÃO SEGURA</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
